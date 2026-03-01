@@ -1,0 +1,39 @@
+
+p{
+    font-size: 6mm;
+padding: 10px 640px;
+font-family: sans-serif;
+font-weight: bold;
+}
+
+table, .th, .number, td{
+    border: 1px  solid white;
+}
+
+table{
+font-size: 4mm;
+margin: auto;
+font-family: sans-serif;
+
+
+}
+
+.th {
+background-color: green;
+color: white;
+padding: 10px 120px 10px 10px ;
+font-family: sans-serif;
+font-weight: bold;
+
+}
+
+.number{
+    padding: 10px 60px 10px 10px ;
+    background-color: green;
+    color: white;
+
+}
+
+td{
+    padding: 5px 10px;
+}

@@ -1,0 +1,74 @@
+.container{
+
+    display: flex;
+    border: 1px solid black;
+    width: 1260px;
+    height: 820px;
+    flex-wrap:wrap;
+    justify-content: space-between;
+
+}
+
+.card{
+    display: flex;
+    width: 300px;
+    height: 400px;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    flex-direction: column;
+}
+
+
+.car-names{
+    margin-top: 25px;
+    margin-left: 25px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.car-name{
+    font-size: 20px;
+    margin: 0px;
+}
+
+.card-sport, .gas-station, .manual, .people{
+    font-size: 14px;
+    color: darkgrey;
+    margin:0px;
+
+}
+
+.card-car{
+    width: 250px;
+    height: 100px;
+    padding: 50px 25px;
+
+}
+
+.img-gas-station, .car, .profile-2user{
+    width: 24px;
+    height: 24px;
+}
+
+.card-center{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.card-button{
+    width: 115px;
+    height: 40px;
+    background-color: blue;
+    color: white;
+
+}
+
+.card-price-button{
+    display: flex;
+    justify-content: space-around;
+    padding: 25px;
+}

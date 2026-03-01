@@ -1,0 +1,17 @@
+header {
+    background-color: #cccccc;
+    height: 200px;
+    display: flex;
+    align-items: center; 
+
+}
+
+h2{
+padding: 80px; 
+}
+
+nav{
+display: flex;
+justify-content: space-around;
+width: 70%;
+}
